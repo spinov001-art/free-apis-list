@@ -142,6 +142,8 @@ Requirements for inclusion:
 
 ## Related Projects
 
+- [API Authentication Guide](https://github.com/Spinov001-art/api-authentication-guide) — OAuth, API Keys, Bearer Tokens with Python examples
+
 - [Awesome Web Scraping 2026](https://github.com/Spinov001-art/awesome-web-scraping-2026) — 500+ scraping tools and APIs
 - [PubMed Search](https://github.com/Spinov001-art/pubmed-search) — Query 36M+ medical papers
 - [LLM Cost Calculator](https://github.com/Spinov001-art/llm-cost-calculator) — Compare AI API costs
