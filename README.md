@@ -153,6 +153,11 @@ Requirements for inclusion:
 - [Python Data Pipelines](https://github.com/Spinov001-art/python-data-pipelines) — Copy-paste pipeline templates
 - [AI Tools Comparison](https://github.com/Spinov001-art/ai-tools-comparison) — Benchmarks for all AI tools
 
+## Tutorials
+
+- [PyPI Has a Secret JSON API — Analyze Any Python Package](https://dev.to/0012303/pypi-has-a-secret-json-api-analyze-any-python-package-without-installing-it-56io)
+- [I Built 51 GitHub Repos in 10 Days — What Got Traffic](https://dev.to/0012303/i-built-51-github-repos-in-10-days-here-is-what-actually-got-traffic-np0)
+
 ## License
 
 MIT
