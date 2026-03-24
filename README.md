@@ -147,6 +147,9 @@ Requirements for inclusion:
 - [LLM Cost Calculator](https://github.com/Spinov001-art/llm-cost-calculator) — Compare AI API costs
 - [Prompt Engineering Guide](https://github.com/Spinov001-art/prompt-engineering-guide) — LLM prompt patterns
 - [AI Market Research Reports](https://github.com/Spinov001-art/ai-market-research-reports) — Real market data
+- [API Rate Limits Guide](https://github.com/Spinov001-art/api-rate-limits-guide) — Every API's rate limits in one place
+- [Python Data Pipelines](https://github.com/Spinov001-art/python-data-pipelines) — Copy-paste pipeline templates
+- [AI Tools Comparison](https://github.com/Spinov001-art/ai-tools-comparison) — Benchmarks for all AI tools
 
 ## License
 
