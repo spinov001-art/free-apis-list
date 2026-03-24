@@ -2,7 +2,9 @@
 
 > 200+ APIs that work without registration, API keys, or payment. Copy-paste the URL and get data.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/spinov001-art/free-apis-list?style=social)](https://github.com/spinov001-art/free-apis-list) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**⭐ Star this repo** to bookmark it — updated weekly with new APIs.
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](pulls)
 [![Updated: March 2026](https://img.shields.io/badge/Updated-March_2026-blue.svg)]()
 
@@ -88,6 +90,7 @@ curl -s "https://api.github.com/users/octocat" | head -5
 | [GitHub](https://api.github.com) | Repos, users, code | 60 req/hr | `curl "https://api.github.com/search/repositories?q=web+scraping&sort=stars&per_page=3"` |
 | [npm Registry](https://registry.npmjs.org) | JS packages | Unlimited | `curl "https://registry.npmjs.org/-/v1/search?text=scraper&size=3"` |
 | [PyPI](https://pypi.org/pypi) | Python packages | Unlimited | `curl "https://pypi.org/pypi/requests/json"` |
+| [pypistats.org](https://pypistats.org/api) | PyPI download stats | Unlimited | `curl "https://pypistats.org/api/packages/fastapi/recent"` |
 | [crates.io](https://crates.io/api/v1) | Rust packages | Unlimited | `curl "https://crates.io/api/v1/crates?q=web+scraping&per_page=3"` |
 | [Hacker News](https://hacker-news.firebaseio.com) | HN stories | Unlimited | `curl "https://hacker-news.firebaseio.com/v0/topstories.json"` |
 | [StackExchange](https://api.stackexchange.com) | Q&A data | 300 req/day | `curl "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&tagged=python&site=stackoverflow&pagesize=3"` |
