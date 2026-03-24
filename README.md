@@ -166,6 +166,9 @@ Requirements for inclusion:
 - [OpenAlex Research Tools](https://github.com/spinov001-art/openalex-research-tools) — Python scripts for academic research
 - [awesome-web-scraping-2026](https://github.com/spinov001-art/awesome-web-scraping-2026) — 77+ data collection tools
 - [pypi-package-analyzer](https://github.com/spinov001-art/pypi-package-analyzer) — Analyze Python packages via API
+- [Free Security APIs Toolkit](https://github.com/spinov001-art/free-security-apis-toolkit) — HIBP, WHOIS, VirusTotal, Shodan, PyPI scanner
+- [GitHub Portfolio Analyzer](https://github.com/spinov001-art/github-portfolio-analyzer) — Analyze developer profiles via API
+- [Python Supply Chain Scanner](https://github.com/spinov001-art/python-supply-chain-scanner) — Scan dependencies for risks
 
 ## License
 
