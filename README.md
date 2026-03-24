@@ -31,6 +31,7 @@ curl -s "https://api.github.com/users/octocat" | head -5
 - [Health & Science](#health--science)
 - [Social & People](#social--people)
 - [Fun & Random](#fun--random)
+- [Security & Intelligence](#security--intelligence)
 
 ---
 
@@ -131,6 +132,17 @@ curl -s "https://api.github.com/users/octocat" | head -5
 | [Cat Facts](https://catfact.ninja) | Random cat facts | Unlimited | `curl "https://catfact.ninja/fact"` |
 | [Bored API](https://www.boredapi.com) | Random activities | Unlimited | `curl "https://www.boredapi.com/api/activity"` |
 | [Quotes](https://zenquotes.io) | Random quotes | 5 req/30s | `curl "https://zenquotes.io/api/random"` |
+
+## Security & Intelligence
+
+| API | Description | Auth | Example |
+|-----|-------------|------|---------|
+| [HIBP Passwords](https://haveibeenpwned.com/API/v3) | Check breached passwords (k-anonymity) | No key | `curl "https://api.pwnedpasswords.com/range/5BAA6"` |
+| [RDAP](https://rdap.org) | Domain WHOIS data in JSON | No key | `curl "https://rdap.org/domain/google.com"` |
+| [Wayback Machine](https://archive.org/help/wayback_api.php) | Historical website snapshots | No key | `curl "https://archive.org/wayback/available?url=google.com"` |
+| [VirusTotal](https://www.virustotal.com) | Scan URLs/files against 70+ AV engines | Free key | 500 lookups/day |
+| [Shodan](https://www.shodan.io) | Internet-connected device search | Free key | 100 queries/month |
+| [AbuseIPDB](https://www.abuseipdb.com) | Check IP reputation | Free key | 1000 checks/day |
 
 ---
 
