@@ -161,6 +161,12 @@ Requirements for inclusion:
 - [PyPI Has a Secret JSON API — Analyze Any Python Package](https://dev.to/0012303/pypi-has-a-secret-json-api-analyze-any-python-package-without-installing-it-56io)
 - [I Built 51 GitHub Repos in 10 Days — What Got Traffic](https://dev.to/0012303/i-built-51-github-repos-in-10-days-here-is-what-actually-got-traffic-np0)
 
+## Related Projects
+
+- [OpenAlex Research Tools](https://github.com/spinov001-art/openalex-research-tools) — Python scripts for academic research
+- [awesome-web-scraping-2026](https://github.com/spinov001-art/awesome-web-scraping-2026) — 77+ data collection tools
+- [pypi-package-analyzer](https://github.com/spinov001-art/pypi-package-analyzer) — Analyze Python packages via API
+
 ## License
 
 MIT
