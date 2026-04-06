@@ -159,7 +159,7 @@ Requirements for inclusion:
 
 - [API Authentication Guide](https://github.com/Spinov001-art/api-authentication-guide) — OAuth, API Keys, Bearer Tokens with Python examples
 
-- [Awesome Web Scraping 2026](https://github.com/Spinov001-art/awesome-web-scraping-2026) — 500+ scraping tools and APIs
+- [Awesome Web Scraping 2026](https://github.com/Spinov001-art/awesome-web-scraping) — 500+ scraping tools and APIs
 - [PubMed Search](https://github.com/Spinov001-art/pubmed-search) — Query 36M+ medical papers
 - [LLM Cost Calculator](https://github.com/Spinov001-art/llm-cost-calculator) — Compare AI API costs
 - [Prompt Engineering Guide](https://github.com/Spinov001-art/prompt-engineering-guide) — LLM prompt patterns
@@ -176,11 +176,19 @@ Requirements for inclusion:
 ## Related Projects
 
 - [OpenAlex Research Tools](https://github.com/spinov001-art/openalex-research-tools) — Python scripts for academic research
-- [awesome-web-scraping-2026](https://github.com/spinov001-art/awesome-web-scraping-2026) — 77+ data collection tools
+- [awesome-web-scraping](https://github.com/spinov001-art/awesome-web-scraping) — 77+ data collection tools
 - [pypi-package-analyzer](https://github.com/spinov001-art/pypi-package-analyzer) — Analyze Python packages via API
 - [Free Security APIs Toolkit](https://github.com/spinov001-art/free-security-apis-toolkit) — HIBP, WHOIS, VirusTotal, Shodan, PyPI scanner
 - [GitHub Portfolio Analyzer](https://github.com/spinov001-art/github-portfolio-analyzer) — Analyze developer profiles via API
 - [Python Supply Chain Scanner](https://github.com/spinov001-art/python-supply-chain-scanner) — Scan dependencies for risks
+
+## Need Custom API Integration?
+
+I build production API integrations and data pipelines. 79 scrapers on [Apify Store](https://apify.com/knotless_cadence) | 265+ GitHub repos.
+
+**For developers:** Custom API wrapper or data pipeline — $100 flat rate, delivered in 48 hours. Email **spinov001@gmail.com**
+
+**For companies:** Sponsored technical article about your API reaching 100+ developers/week. Pilot rate: $100/article. Email **spinov001@gmail.com**
 
 ## License
 
