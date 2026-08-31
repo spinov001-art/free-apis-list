@@ -64,6 +64,7 @@ curl -s "https://api.github.com/users/octocat" | head -5
 | [Yahoo Finance](https://query1.finance.yahoo.com) | Stock data | Undocumented | `curl "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=5d&interval=1d"` |
 | [ExchangeRate](https://open.er-api.com) | Currency exchange | 1500/mo | `curl "https://open.er-api.com/v6/latest/USD"` |
 | [SEC EDGAR](https://efts.sec.gov) | Company filings | 10 req/s | `curl "https://efts.sec.gov/LATEST/search-index?q=tesla&dateRange=custom&startdt=2024-01-01"` |
+| [CurrencyFreaks](https://currencyfreaks.com) | Real-time + historical exchange rates, 1,025 currencies | 1,000 req/month free | `curl "https://api.currencyfreaks.com/v2.0/rates/latest?apikey=YOUR_APIKEY"` |
 
 ## Government & Public Data
 
@@ -101,9 +102,10 @@ curl -s "https://api.github.com/users/octocat" | head -5
 | API | Description | Rate Limit | Example |
 |-----|-------------|-----------|---------|
 | [IP Geolocation](http://ip-api.com) | IP to location | 45 req/min | `curl "http://ip-api.com/json/8.8.8.8"` |
-| [Nominatim](https://nominatim.openstreetmap.org) | Geocoding | 1 req/s | `curl "https://nominatim.openstreetmap.org/search?q=new+york&format=json&limit=1"` |
-| [RestCountries](https://restcountries.com) | Country data | Unlimited | `curl "https://restcountries.com/v3.1/name/germany?fields=name,capital,population"` |
+| [Nominatim](https://nominatim.openstreetmap.org) | Geocoding | 1 req/s |`curl "https://nominatim.openstreetmap.org/search?q=new+york&format=json&limit=1"` |
+| [RestCountries](https://restcountries.com) | Country data | Unlimited  | `curl "https://restcountries.com/v3.1/name/germany?fields=name,capital,population"` |
 | [Zippopotam](https://zippopotam.us) | Zip code lookup | Unlimited | `curl "https://api.zippopotam.us/us/10001"` |
+| [IPGeolocation.io](https://ipgeolocation.io) | IP to location, timezone, currency, ASN | 1,000 req/day free forever | `curl "https://api.ipgeolocation.io/v3/ipgeo?apiKey=YOUR_KEY&ip=8.8.8.8"` |
 
 ## Health & Science
 
@@ -143,6 +145,8 @@ curl -s "https://api.github.com/users/octocat" | head -5
 | [VirusTotal](https://www.virustotal.com) | Scan URLs/files against 70+ AV engines | Free key | 500 lookups/day |
 | [Shodan](https://www.shodan.io) | Internet-connected device search | Free key | 100 queries/month |
 | [AbuseIPDB](https://www.abuseipdb.com) | Check IP reputation | Free key | 1000 checks/day |
+| [WhoisFreaks](https://whoisfreaks.com) | Live + historical domain WHOIS, records back to 1986 | Free key, 500 credits | `curl "https://api.whoisfreaks.com/v2.0/whois/live?format=json&domainName=google.com&apiKey=YOUR_KEY"` |
+| [APIFreaks DNS Lookup](https://apifreaks.com/api/dns-lookup) | Live A, AAAA, MX, NS, TXT, SOA, SPF, CNAME records for any hostname | Free key, 10,000 credits | `curl "https://api.apifreaks.com/v1.0/domain/dns/live?host-name=google.com&type=all&apiKey=API-KEY"` |
 
 ---
 
