@@ -95,6 +95,7 @@ curl -s "https://api.github.com/users/octocat" | head -5
 | [crates.io](https://crates.io/api/v1) | Rust packages | Unlimited | `curl "https://crates.io/api/v1/crates?q=web+scraping&per_page=3"` |
 | [Hacker News](https://hacker-news.firebaseio.com) | HN stories | Unlimited | `curl "https://hacker-news.firebaseio.com/v0/topstories.json"` |
 | [StackExchange](https://api.stackexchange.com) | Q&A data | 300 req/day | `curl "https://api.stackexchange.com/2.3/questions?order=desc&sort=votes&tagged=python&site=stackoverflow&pagesize=3"` |
+| [TidalFrame AI](https://tidalframe.ai/agents) | Read-only simulations for testing JSON assertions | Not published | `curl "https://tidalframe.ai/api/v1/airline?plan=reserve&duplicate=true"` |
 
 ## Geo & Maps
 
