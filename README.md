@@ -74,6 +74,7 @@ curl -s "https://api.github.com/users/octocat" | head -5
 | [US Census](https://api.census.gov) | Population data | Unlimited | `curl "https://api.census.gov/data/2020/dec/pl?get=P1_001N,NAME&for=state:*"` |
 | [World Bank](https://data.worldbank.org) | Economic indicators | Unlimited | `curl "https://api.worldbank.org/v2/country/US/indicator/NY.GDP.MKTP.CD?format=json&per_page=3"` |
 | [UN Data](https://data.un.org) | UN statistics | Unlimited | Web interface |
+| [Korea Public Events](https://maldives7700-commits.github.io/openapi.json) | Daily-updated Korean public-institution giveaway events (quizzes, surveys, gifticons) with deadlines and guides | No key; static JSON | `curl "https://maldives7700-commits.github.io/api/v1/events.json"` |
 
 ## Books & Media
 
